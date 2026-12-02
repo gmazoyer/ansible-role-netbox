@@ -14,7 +14,11 @@ way to handle them.
 
 ## Dependencies
 
-None.
+If you use `ansible-core`, install the required collections on the controller:
+
+```sh
+ansible-galaxy collection install community.postgresql community.general
+```
 
 ## Roles Variables
 
